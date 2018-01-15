@@ -1,0 +1,1 @@
+Want more information? Join the [Official Mausoleum Mansion Discord Server](https://discord.gg/44M34Sx) for more support!
