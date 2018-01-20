@@ -9,4 +9,4 @@ All cards are in this format #XXX - CARDNAME - INTELLECT - TYPE - EFFECT
 * #062 - Razers - 3 - Visit - Lose 1 minion. 1-Strength attack to target.
 * #063 - Colliders - 1 - Visit - Lose 3 minions. 1-Strength rampage attack to target.
 * #064 - Kidnappers - 4 - Visit - Lose 2 minions. 1-Strength silent attack to target.
-* #065 - Spawn - 10 - Instant - Summon 2 minions if you have less than 5.
+* #065 - Spawn - 9 - Instant - Summon 2 minions if you have less than 5.
