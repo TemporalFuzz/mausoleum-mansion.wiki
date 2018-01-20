@@ -1,6 +1,6 @@
 Faction: Impostor
 
-Subclass: Deception
+Subclass: Support
 
 Vote Strength: 1
 
