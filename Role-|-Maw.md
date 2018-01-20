@@ -1,4 +1,9 @@
+Faction: Neutral
+
+Subclass: Killing
+
 Vote Strength: 1
+
 Defense: 0
 
 Cards:
