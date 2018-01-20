@@ -9,4 +9,4 @@ Cards:
 * 2 x #055 Revile
 * 1 x #019 Betray
 * 1 x #027 Vigilance
-* 1 x #032 Reveal
+* 1 x #054 Shuffle
