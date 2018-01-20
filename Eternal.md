@@ -1,4 +1,9 @@
+Faction: Neutral
+
+Subclass: Benign
+
 Vote Strength: 1
+
 Defense: 0
 
 * 5 x #027 Vigilance
