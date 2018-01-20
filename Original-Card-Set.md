@@ -15,7 +15,7 @@ All cards are in this format
 * #011 - Rejuvenate - 1 - Instant - Gain 1 Intellect per card in your hand.
 * #012 - Beyond - 3 - Instant - Discard your hand, then draw four cards.
 * #013 - Conjecture - 3 - Instant - Lose all Intellect and draw that many cards.
-* #014 - Avenge - 8 - Visit - 2-Strength attack to target. If this kills a Guest, lose all Intellect tomorrow.
+* #014 - Avenge - 7 - Visit - 1-Strength attack to target. If this kills a Guest, lose all Intellect tomorrow.
 * #015 - Death [RARE] - 3 - Visit - Discard your hand. 3 Strength attack to target.
 * #016 - Threaten - 1 - Visit - Target discards a random card.
 * #017 - Deprive - 4 - Visit - Target discards two random cards.
