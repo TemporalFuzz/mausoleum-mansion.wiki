@@ -28,7 +28,7 @@ All cards are in this format
 * #024 - Rest - 4 - Instant - Refresh hand and draw a card.
 * #025 - Guard - 8 - Visit - Target gains 1 defense. 1-Strength attack to all of target's visitors.
 * #026 - Valiant - 9 - Visit - Target gains 1 defense. 2-Strength attack to random target visitor.
-* #027 - Vigilance - 5 - Instant - +1 defense tonight.
+* #027 - Vigilance - 4 - Instant - +1 defense tonight.
 * #028 - Sabotage - 6 - Visit - -1 defense to target tonight.
 * #029 - Unstoppable [RARE] - 10 - Visit - Target discards hand and draws two cards.
 * #030 - Distract - 5 - Visit - Target loses 5 Intellect tomorrow.
