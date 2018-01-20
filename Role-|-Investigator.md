@@ -1,4 +1,9 @@
+Faction: Guest
+
+Subclass: Investigative
+
 Vote Strength: 1
+
 Defense: 0
 
 Cards:
