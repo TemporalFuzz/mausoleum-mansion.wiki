@@ -1,4 +1,9 @@
+Faction: Guest
+
+Subclass: Support
+
 Vote Strength: 2
+
 Defense: 0
 
 Cards:
