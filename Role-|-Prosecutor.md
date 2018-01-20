@@ -1,4 +1,9 @@
+Faction: Impostor
+
+Subclass: Deception
+
 Vote Strength: 2
+
 Defense: 0
 
 * 4 x #020 Bribe
